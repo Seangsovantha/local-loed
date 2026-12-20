@@ -34,6 +34,14 @@ The desktop build writes an NSIS installer and portable executable to `release/`
 
 Serve the production `dist/` folder from HTTPS (or localhost) to enable PWA installation in Chrome and Edge. The service worker caches the app shell and production assets. Electron packages its own local copy of the interface.
 
+## Publish the website with HTTPS
+
+The `Deploy GitHub Pages` workflow publishes the site on every push to `main`. Enable **Settings → Pages → Build and deployment → Source → GitHub Actions** once in the repository settings. After the first successful deployment, visit:
+
+`https://seangsovantha.github.io/local-loed/`
+
+The Pages build uses the repository subpath for assets, PWA installation, and Windows download links. Installer files are tracked with Git LFS and included in the published site.
+
 ## Supported display profiles
 
 Built-in resolution presets are 128×64, 128×32, 96×16, and 64×48; custom dimensions from 8 to 512 pixels are also supported. The generated U8g2 constructor uses the selected driver and the closest matching built-in controller geometry. For custom panels, verify the controller constructor and wiring against the panel's datasheet before uploading.

@@ -591,12 +591,12 @@ function App() {
                   <span className="download-menu-icon"><Zap size={15} /></span>
                   <div><b>OLED LOCAL for Windows</b><small>Works offline · No account</small></div>
                 </div>
-                <a href="/downloads/OLED-LOCAL-Portable-1.0.0.exe" download onClick={() => setDownloadMenuOpen(false)}>
-                  <span><b>Portable app</b><small>110 MB · No installation required</small></span>
+                <a href={`${import.meta.env.BASE_URL}downloads/OLED-LOCAL-Portable-1.0.0.exe`} download onClick={() => setDownloadMenuOpen(false)}>
+                  <span><b>Portable app</b><small>331 MB · No installation required</small></span>
                   <Download size={15} />
                 </a>
-                <a href="/downloads/OLED-LOCAL-Setup-1.0.0.exe" download onClick={() => setDownloadMenuOpen(false)}>
-                  <span><b>Windows installer</b><small>122 MB · Start Menu & desktop shortcuts</small></span>
+                <a href={`${import.meta.env.BASE_URL}downloads/OLED-LOCAL-Setup-1.0.0.exe`} download onClick={() => setDownloadMenuOpen(false)}>
+                  <span><b>Windows installer</b><small>353 MB · Start Menu & desktop shortcuts</small></span>
                   <Download size={15} />
                 </a>
                 {installPrompt && (
